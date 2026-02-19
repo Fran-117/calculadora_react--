@@ -7,6 +7,7 @@ function App() {
   const [den1, setDen1] = useState(0)
   const [num2, setNum2] = useState(0)
   const [den2, setDen2] = useState(0)
+  const [Resultado, setResultado] = useState(null)
 
   return (
     <>
@@ -43,11 +44,13 @@ function App() {
       </div>
 
       <div className="Contenedor-botones">
-        <button onClick={() => alert(Sumar(num1, den1, num2, den2))}>Sumar</button>
-        <button onClick={() => alert(Restar(num1, den1, num2, den2))}>Restar</button>
-        <button onClick={() => alert(Multiplicar(num1, den1, num2, den2))}>Multiplicar</button>
-        <button onClick={() => alert(Dividir(num1, den1, num2, den2))}>Dividir</button>
+        <button onClick={() => setResultado(Sumar(num1, den1, num2, den2))}>Sumar</button>
+        <button onClick={() => setResultado(Restar(num1, den1, num2, den2))}>Restar</button>
+        <button onClick={() => setResultado(Multiplicar(num1, den1, num2, den2))}>Multiplicar</button>
+        <button onClick={() => setResultado(Dividir(num1, den1, num2, den2))}>Dividir</button>
       </div>
+
+      <h2>El resultado es: {Resultado}</h2>
     </>
   )
 }
