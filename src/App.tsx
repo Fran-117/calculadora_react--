@@ -7,7 +7,7 @@ function App() {
   const [den1, setDen1] = useState(0)
   const [num2, setNum2] = useState(0)
   const [den2, setDen2] = useState(0)
-  const [Resultado, setResultado] = useState(null)
+  const [Resultado, setResultado] = useState(0)
 
   return (
     <>
