@@ -7,7 +7,7 @@ function App() {
   const [den1, setDen1] = useState(0)
   const [num2, setNum2] = useState(0)
   const [den2, setDen2] = useState(0)
-  
+
   return (
     <>
       <h1>Calculadora de Fracciones</h1>
@@ -21,8 +21,32 @@ function App() {
             </tr>
           </thead>
 
-
+          <tbody>
+            <tr>
+              <td>
+                <input type="number" placeholder="Numerador" onChange={(e) => setNum1(parseInt(e.target.value))} />
+              </td>
+              <td>
+                <input type="number" placeholder="Numerador" onChange={(e) => setNum2(parseInt(e.target.value))} />
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <input type="number" placeholder="Denominador" onChange={(e) => setDen1(parseInt(e.target.value))} />
+              </td>
+              <td>
+                <input type="number" placeholder="Denominador" onChange={(e) => setDen2(parseInt(e.target.value))} />
+              </td>
+            </tr>
+          </tbody>
         </table>
+      </div>
+
+      <div className="Contenedor-botones">
+        <button onClick={() => alert(Sumar(num1, den1, num2, den2))}>Sumar</button>
+        <button onClick={() => alert(Restar(num1, den1, num2, den2))}>Restar</button>
+        <button onClick={() => alert(Multiplicar(num1, den1, num2, den2))}>Multiplicar</button>
+        <button onClick={() => alert(Dividir(num1, den1, num2, den2))}>Dividir</button>
       </div>
     </>
   )
